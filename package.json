@@ -12,7 +12,7 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "cypress": "16.3.0",
+    "cypress": "16.5.1",
     "eslint": "10.15.0",
     "eslint-config-prettier": "10.1.8",
     "prettier": "3.10.2",
