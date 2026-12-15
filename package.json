@@ -14,7 +14,7 @@
   "devDependencies": {
     "cypress": "16.5.1",
     "eslint": "10.17.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.2.0",
     "prettier": "3.10.3",
     "typescript": "6.0.3",
     "typescript-eslint": "8.75.0"
